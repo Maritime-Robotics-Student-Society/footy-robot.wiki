@@ -7,7 +7,7 @@ Minimalist hardware:
 | ------------- |:-------------:| -----:|
 |   RPi zero    |   5     ||   
 |   Power bank  | 10       |  small, so it fits in with the RPi |
-|   Compass     |          ||
+|   Compass     |  4        | no IMU, just a magnetometer|
 | Wind direction | 0       | wind direction will be announced via wifi/set to const. |
 |  Wifi antenna |       ||
 |  Waterproof connector for wifi antenna  || may be worth having sufficient connections so a GPS *could* be added|
